@@ -15,3 +15,7 @@ Mohammed Ali Bazil
 
 ## Fun Fact
 I enjoy learning while listening to music
+
+## Hobbies
+- Coding small projects
+- Reading tech blogs
